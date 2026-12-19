@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420">
+  <rect width="1200" height="420" fill="#0a1628"/>
+  <text x="600" y="48" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="28" font-weight="700" fill="#ffffff">How it works</text>
+  <g font-family="Segoe UI, Arial, sans-serif" font-size="19" fill="#ffffff" text-anchor="middle">
+    <rect x="40" y="110" width="240" height="110" rx="14" fill="#12294d" stroke="#c9a227"/>
+    <text x="160" y="155">orders.csv</text><text x="160" y="185" fill="#b8c4d8" font-size="16">due, phone, claimed TrxID</text>
+    <rect x="40" y="260" width="240" height="110" rx="14" fill="#12294d" stroke="#c9a227"/>
+    <text x="160" y="305">statement.csv</text><text x="160" y="335" fill="#b8c4d8" font-size="16">your wallet history export</text>
+    <rect x="470" y="185" width="260" height="110" rx="14" fill="#c9a227"/>
+    <text x="600" y="230" fill="#0a1628" font-weight="700">reconcile()</text>
+    <text x="600" y="260" fill="#0a1628" font-size="16">TrxID + amount + sender</text>
+    <rect x="900" y="90" width="260" height="100" rx="14" fill="#12294d" stroke="#3fae6a"/>
+    <text x="1030" y="132">matched</text><text x="1030" y="160" fill="#b8c4d8" font-size="16">safe to dispatch</text>
+    <rect x="900" y="215" width="260" height="100" rx="14" fill="#12294d" stroke="#d9534f"/>
+    <text x="1030" y="250">exceptions</text><text x="1030" y="278" fill="#b8c4d8" font-size="16">short / reused / not found</text>
+    <rect x="900" y="335" width="260" height="70" rx="14" fill="#12294d" stroke="#c9a227"/>
+    <text x="1030" y="378" font-size="17">BN/EN customer messages</text>
+  </g>
+  <g stroke="#c9a227" stroke-width="3" fill="none">
+    <path d="M280 165 L470 220"/><path d="M280 315 L470 260"/>
+    <path d="M730 215 L900 145"/><path d="M730 250 L900 260"/><path d="M730 280 L900 365"/>
+  </g>
+</svg>

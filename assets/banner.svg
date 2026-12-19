@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="320" viewBox="0 0 1200 320">
+  <defs><linearGradient id="g" x1="0" y1="0" x2="1" y2="1">
+    <stop offset="0" stop-color="#0a1628"/><stop offset="1" stop-color="#12294d"/>
+  </linearGradient></defs>
+  <rect width="1200" height="320" fill="url(#g)"/>
+  <rect x="0" y="312" width="1200" height="8" fill="#c9a227"/>
+  <circle cx="1050" cy="90" r="130" fill="none" stroke="#c9a227" stroke-opacity="0.25" stroke-width="2"/>
+  <circle cx="1050" cy="90" r="85" fill="none" stroke="#c9a227" stroke-opacity="0.35" stroke-width="2"/>
+  <text x="70" y="130" font-family="Segoe UI, Arial, sans-serif" font-size="58" font-weight="700" fill="#ffffff">mfs-payment-reconciler</text>
+  <text x="72" y="185" font-family="Segoe UI, Arial, sans-serif" font-size="27" fill="#c9a227">A screenshot is not a payment. Match the TrxID.</text>
+  <text x="72" y="235" font-family="Segoe UI, Arial, sans-serif" font-size="21" fill="#b8c4d8">Offline bKash / Nagad / Rocket reconciliation for Bangladesh sellers</text>
+</svg>
