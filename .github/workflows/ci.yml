@@ -1,0 +1,23 @@
+name: CI
+on:
+  push:
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        python-version: ["3.10", "3.11", "3.12"]
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: ${{ matrix.python-version }}
+      - name: Compile
+        run: python -m compileall -q mfs_payment_reconciler tests
+      - name: Install pytest
+        run: pip install pytest
+      - name: Test
+        run: python -m pytest -q
+      - name: Smoke CLI
+        run: python -m mfs_payment_reconciler examples/orders.csv examples/statement.csv
