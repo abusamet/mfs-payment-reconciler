@@ -1,0 +1,26 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "mfs-payment-reconciler"
+version = "0.1.0"
+description = "Offline bKash/Nagad/Rocket payment reconciliation: match claimed TrxIDs against your own wallet statement"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+authors = [
+    { name = "Abu Samet Ibna Haque" },
+]
+keywords = ["bkash", "nagad", "rocket", "reconciliation", "bangladesh", "f-commerce", "trxid"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Utilities",
+]
+
+[project.scripts]
+mfs-reconcile = "mfs_payment_reconciler.cli:main"
+
+[tool.setuptools]
+packages = ["mfs_payment_reconciler"]
